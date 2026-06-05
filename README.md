@@ -3,7 +3,7 @@
 A simple and interactive real-time chat interface built using **HTML, CSS, and JavaScript**. This project demonstrates how modern messaging applications work on the frontend without requiring a backend server.
 
 ## 🚀 Features
-
+ 
 * ✅ Chat input field and send button
 * ✅ Messages appear instantly in the chat window
 * ✅ Different styles for sent and received messages
